@@ -1,0 +1,58 @@
+# install virtual environement
+pip install virtualenv
+
+# create virtual environment
+python -m venv env
+virtualenv env                # env is the name of virtual environment
+(either use line 5 or 6 to create virtual environment)
+
+# activate virtual environement
+env\Scripts\activate
+
+# install django
+pip install django
+
+# startproject 
+django-admin startproject project_name
+django-admin startproject project_name . 
+
+# run server
+python manage.py runserver
+
+# create new app
+python manage.py startapp app_name
+
+# migration file
+python manage.py makemigrations
+
+# migrate
+python manage.py migrate
+
+# create superuser
+python manage.py createsuperuser
+
+# shell
+python manage.py shell
+
+from app_name.file_name import model_name
+
+# CRUD operation (Create, reterive, Update, Delete)
+# view all data in a model
+model_name.objects.all()
+model_name.objects.all().values()
+
+# create new data
+model_name.objects.create(field1 = "...", field2 = "....", ......)
+
+# single data reterive
+a = model_name.objects.get(unique_field = "..")
+
+# update
+a.field1 = "...."
+a.save()
+
+# Delete
+a.delete()
+
+# filter
+model_name.objects.filter(field1 = ".....", field2 = "....", .....)

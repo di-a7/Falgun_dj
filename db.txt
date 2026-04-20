@@ -1,0 +1,7 @@
+# Todolist
+
+- name         STR
+- description  STR
+- status       BOOLEAN
+- start_data   DATE
+- end_date     DATE

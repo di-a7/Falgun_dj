@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Add Task{% endblock title %}
+
+{% block body %}
+
+<div class="container">
+   <form method="POST">
+      {% csrf_token %}
+      {% if error %}
+      <div class="alert alert-danger" role="alert">
+         {{error}}
+      </div>
+      {% endif %}
+      <div class="mb-3">
+         <label for="exampleInputEmail1" class="form-label">Title</label>
+         <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" name="title">
+      </div>
+
+      <div class="form-floating">
+         <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea" name="description"></textarea>
+         <label for="floatingTextarea">Description</label>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Submit</button>
+   </form>
+</div>
+
+{% endblock body %}
+
+{% comment %} { "title":"first task", "description":"task description" } {% endcomment %}
